@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ES6_2 </title>
+</head>
+<body>
+  <p id="output"></p>
+
+  <script>
+    const person = {
+      name: "Priya",
+      age: 21,
+      country: "Us"
+    };
+
+    const { name, age } = person;
+    const vegetable = ["tomato", "potato", "onion"];
+    const [firstvegetable, secondvegetable] = vegetable;
+    const copiedvegetable = [...vegetable];
+    function addNumbers(...numbers) {
+      let sum = 0;
+      for (let num of numbers) {
+        sum += num;
+      }
+      return sum;
+    }
+
+    const total = addNumbers(10, 20, 90, 40);
+
+    document.getElementById("output").textContent =
+      `Object Destructuring:\nName: ${name}, Age: ${age}\n\n` +
+      `Array Destructuring:\nFirst: ${firstvegetable}, Second: ${secondvegetable}\n\n` +
+      `Copied Array: ${copiedvegetable}\n\n` +
+      `Sum using Rest Operator: ${total}`;
+  </script>
+
+</body>
+</html>

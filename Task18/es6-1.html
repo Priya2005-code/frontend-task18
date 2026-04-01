@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ES6_1</title>
+</head>
+<body>
+  <p id="output"></p>
+
+  <script>
+    const country = "India";
+    name = "Priya";
+    const message = `Hello, ${name} from ${country}!`;
+    function greet(user = "Guest") {
+      return `Welcome, ${user}!`;
+    }
+
+    const result1 = greet("Hari");
+    const result2 = greet();
+
+    document.getElementById("output").textContent =
+      `Name: ${name}\n` +
+      `Country: ${country}\n` +
+      `Message: ${message}\n\n` +
+      `Result 1: ${result1}\n` +
+      `Result 2: ${result2}`;
+  </script>
+
+</body>
+</html>
